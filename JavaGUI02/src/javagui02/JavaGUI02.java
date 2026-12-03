@@ -19,9 +19,7 @@ public class JavaGUI02 {
         mf.setVisible(true);
         mf.setResizable(false);
         
-        PictureFrame pf = new PictureFrame("My pictureframe");
-        pf.setVisible(true);
-        pf.setResizable(false);
+        
         
         System.out.println(System.getProperty("user.dir"));
     }
